@@ -355,7 +355,8 @@ footer {
 @media (max-width: 900px) {
   .hero {
     flex-direction: column;
-    text-align: left;
+    /* Use logical alignment so RTL and LTR both look correct */
+    text-align: start;
   }
 
   nav {
